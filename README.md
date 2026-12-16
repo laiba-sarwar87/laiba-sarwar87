@@ -1,7 +1,7 @@
 # Hi, I'm Laiba Sarwar 👋
 
 **BSIT Student | Aspiring Full Stack Developer | Learning AI**
-
+**Open to AI Internships | Entry-Level Full Stack Roles | Freelance Projects**
 ---
 
 ## 👩‍💻 About Me
@@ -9,7 +9,8 @@
 - 🎓 BSIT student (7th semester) at the University of the Punjab, Lahore
 - 💻 Building full-stack development skills: front-end with HTML, CSS and JavaScript, back-end with Python
 - 🤖 Exploring AI alongside, starting with Python, Pandas and NumPy
-- 🔭 Currently building: a Weather App that fetches live data from an API
+- 🔭 Currently building: Backend with Python & FastAPI, and Frontend with JavaScript
+- 🎯 Goal: To become a Full Stack Developer who can build complete web apps with AI features
 - 📫 Email: laibasarwar87@gmail.com 
 
 ---
